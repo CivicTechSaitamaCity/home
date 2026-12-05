@@ -9,8 +9,9 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.9",
-    "astro": "^6.2.1",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "astro": "^7.4.14",
     "typescript": "^6.0.3"
   },
   "overrides": {
