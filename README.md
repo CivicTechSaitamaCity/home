@@ -20,15 +20,16 @@
 
 ### アーキテクチャ
 
-- Astro 5 ベースの静的サイト
+- Astro 7 ベースの静的サイト
 - `content/` 配下のMarkdownを `import.meta.glob()` で読み込む構成
 - 静的サイト生成（SSG）を前提に運用
 
 ### 主な利用技術
 
-- `astro` `5.x`
+- `astro` `7.x`
+- `@astrojs/markdown-remark`（Markdown の処理系。古い画像パスを直す remark プラグイン用）
 - `@astrojs/check`
-- `typescript`
+- `typescript` `6.x`（`@astrojs/check` が 7 に未対応のため）
 
 ### コンテンツ管理
 
@@ -52,7 +53,7 @@
 
 ### 前提環境
 
-- Node.js `24.14.0`（`.node-version`）
+- Node.js `26.14.0`（`.node-version`）
 - npm（Node.js 同梱）
 
 ### セットアップ
@@ -67,7 +68,7 @@ npm ci
 npm run dev
 ```
 
-ブラウザで `http://localhost:3000` を開いて確認します。
+ブラウザで `http://localhost:4321` を開いて確認します。
 
 ### 本番ビルド
 
